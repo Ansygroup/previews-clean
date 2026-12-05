@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Preview</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;min-height:100vh;background:#f6f9fa;color:#12212b}</style>
+</head><body><div id="m" style="max-width:520px;padding:32px;text-align:center">
+<h2 style="margin:0 0 8px">Preview link incomplete</h2>
+<p style="color:#5a6b76">Ask for your business preview link and it will open the right page.</p>
+</div>
+<script>
+var S=["ac678", "ajs-bakery", "all713", "almar", "autodan770", "autorx", "autoseven817", "bigbobs", "bills423", "bobsservice", "boiseauto", "briarwood", "browns", "caseys", "chathvac", "chattspa", "cmd", "cobb", "douro-bakery", "ebenezer", "figs", "gatewayauto", "ginos", "greendoor-bakery", "griffin", "hiline", "kbfence", "knoxauto", "lawnranger", "littleguy", "mincz", "minerexc", "noland901", "paddock", "providence", "quality662", "qualitymech", "rdsconcrete", "riverbend", "riversidejunk", "signal", "simondselectric", "sounddetail", "supereagle", "t931", "thongs901", "tilden", "tire662", "tomsauto", "twisted-kitchen", "universitytires", "vinsonpe", "wadebryant", "wildhearts-cafe"];
+var b=new URLSearchParams(location.search).get("b");
+if(b&&S.indexOf(b)>-1){location.replace("/previews/"+b+"/"+location.hash);}
+</script></body></html>
